@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+/.venv/
+/venv/
+/.pytest_cache/
+/tests/
+
+# 业务台账、导入原件及导出底稿
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.csv
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+/.env
+/.env.*
+/data/
+
+# 本地文档、调研资料及发布产物
+/使用说明.md
+/汽车消费税政策调研.*
+/cd4745f89db8db30919903fbb403d560.png
+/发布/
+/build/
+/dist/
+*.spec
+*.zip
